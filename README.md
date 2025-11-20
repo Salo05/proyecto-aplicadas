@@ -1,0 +1,2 @@
+# proyecto-aplicadas
+app algoritmos 
